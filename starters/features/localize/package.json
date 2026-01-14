@@ -25,7 +25,7 @@
     "@angular/localize": "^16.2.2"
   },
   "devDependencies": {
-    "@angular/compiler": "^16.2.2",
+    "@angular/compiler": "^21.1.0",
     "@angular/compiler-cli": "^16.2.2"
   },
   "scripts": {

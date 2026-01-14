@@ -24,7 +24,7 @@
     "@types/node": "20.14.11",
     "@types/refractor": "3.4.1",
     "@types/set-cookie-parser": "2.4.10",
-    "estree-util-value-to-estree": "3.1.2",
+    "estree-util-value-to-estree": "3.3.3",
     "github-slugger": "2.0.0",
     "hast-util-heading-rank": "2.1.1",
     "hast-util-to-string": "2.0.0",
