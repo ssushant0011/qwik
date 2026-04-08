@@ -11,7 +11,7 @@
     "undici": "*",
     "valibot": ">=0.36.0 <2",
     "vfile": "6.0.2",
-    "vite": "^5",
+    "vite": "^6",
     "vite-imagetools": "^7",
     "zod": "3.22.4"
   },
@@ -41,7 +41,7 @@
     "unified": "11.0.5",
     "unist-util-visit": "5.0.0",
     "uvu": "0.5.6",
-    "yaml": "2.4.5"
+    "yaml": "2.8.3"
   },
   "engines": {
     "node": ">=16.8.0 <18.0.0 || >=18.11"
@@ -175,7 +175,7 @@
   "license": "MIT",
   "main": "./lib/index.qwik.mjs",
   "peerDependencies": {
-    "vite": "^5"
+    "vite": "^6"
   },
   "publishConfig": {
     "access": "public"
